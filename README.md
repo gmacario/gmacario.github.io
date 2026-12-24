@@ -37,6 +37,8 @@ npm run preview
   [`src/content/pages/`](src/content/pages).
 - Images and other static assets go under [`public/`](public) and are
   referenced with absolute paths (e.g. `/assets/...`, `/images/...`).
+- Fenced code blocks tagged `mermaid` are rendered as
+  [Mermaid](https://mermaid.js.org/) diagrams in the browser.
 
 Site-wide configuration (title, author, social links, etc.) lives in
 [`astro-paper.config.ts`](astro-paper.config.ts).
