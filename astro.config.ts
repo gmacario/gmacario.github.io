@@ -44,6 +44,8 @@ export default defineConfig({
       ],
       rehypePlugins: [rehypeCallouts, rehypeTaskListA11y],
     }),
+    // Mermaid blocks stay as plain code; src/scripts/mermaid.ts draws them.
+    syntaxHighlight: { type: "shiki", excludeLangs: ["math", "mermaid"] },
     shikiConfig: {
       // "min-light" was replaced with Shiki's purpose-built accessible theme:
       // its comment-token color (#c2c3c5 on white) failed WCAG AA contrast
