@@ -1,0 +1,39 @@
+---
+import LinkButton from "@/components/LinkButton.astro";
+import IconFeedback from "@/assets/icons/IconFeedback.svg";
+import { useTranslations } from "@/i18n";
+import config from "@/config";
+
+type Props = {
+  postTitle: string;
+};
+
+const { postTitle } = Astro.props;
+const { feedback } = config.features;
+
+let href = "";
+if (feedback.enabled) {
+  const url = new URL(feedback.url);
+  url.searchParams.set("title", `Feedback: ${postTitle}`);
+  url.searchParams.set("body", `Post: ${Astro.url.href}\n\n`);
+  href = url.href;
+}
+
+const t = useTranslations(Astro.currentLocale);
+---
+
+{
+  href && (
+    <div class="my-4 flex justify-center sm:justify-start" data-pagefind-ignore>
+      <LinkButton
+        href={href}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="border-border gap-1.5 rounded border px-3 py-2"
+      >
+        <IconFeedback class="inline-block" />
+        <span>{t.post.feedback}</span>
+      </LinkButton>
+    </div>
+  )
+}

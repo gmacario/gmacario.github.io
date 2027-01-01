@@ -37,6 +37,12 @@ export default defineAstroPaperConfig({
       enabled: true,
       url: "https://github.com/gmacario/gmacario.github.io/edit/main/",
     },
+    // "Feedback" button on posts: opens a prefilled issue from the template,
+    // which applies the label for readers who can't set labels themselves.
+    feedback: {
+      enabled: true,
+      url: "https://github.com/gmacario/gmacario.github.io/issues/new?template=feedback.md",
+    },
     search: "pagefind",
   },
   analytics: {

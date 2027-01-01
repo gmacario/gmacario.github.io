@@ -35,6 +35,7 @@ const config: ResolvedAstroPaperConfig = {
     showArchives: userConfig.features?.showArchives ?? true,
     showBackButton: userConfig.features?.showBackButton ?? true,
     editPost: userConfig.features?.editPost ?? { enabled: false },
+    feedback: userConfig.features?.feedback ?? { enabled: false },
     search: userConfig.features?.search ?? "pagefind",
   },
   analytics: {

@@ -54,6 +54,14 @@ interface FeaturesConfig {
         url: string;
       }
     | { enabled: false };
+  /** "Feedback" button shown on post detail pages. */
+  feedback?:
+    | {
+        enabled: true;
+        /** "New issue" URL; the post title and link are added to it */
+        url: string;
+      }
+    | { enabled: false };
   /**
    * Search provider. "pagefind" ships in the base template.
    * Set to false to disable search entirely.
