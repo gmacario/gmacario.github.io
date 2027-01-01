@@ -107,7 +107,7 @@ every build, previews included.
 
 Disclaimer: [IANAL](https://en.wikipedia.org/wiki/IANAL)
 
-Copyright 2006-2026 [Gianpaolo Macario](https://gmacario.github.io/).
+Copyright 2006-2027 [Gianpaolo Macario](https://gmacario.github.io/).
 
 The contents of this repository and the executable distribution are licensed
 under the terms of the MIT license as detailed in the [LICENSE](LICENSE) file,
