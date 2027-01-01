@@ -32,9 +32,10 @@ export default defineAstroPaperConfig({
     dynamicOgImage: false,
     showArchives: true,
     showBackButton: true,
-    // "Edit page" links are off for now; can be enabled with the repo edit URL.
+    // The post's source path is appended to this URL.
     editPost: {
-      enabled: false,
+      enabled: true,
+      url: "https://github.com/gmacario/gmacario.github.io/edit/main/",
     },
     search: "pagefind",
   },
@@ -54,6 +55,11 @@ export default defineAstroPaperConfig({
     { name: "whatsapp", url: "https://wa.me/?text=" },
     { name: "facebook", url: "https://www.facebook.com/sharer.php?u=" },
     { name: "x", url: "https://x.com/intent/post?url=" },
+    {
+      name: "linkedin",
+      url: "https://www.linkedin.com/sharing/share-offsite/?url=",
+      linkTitle: "Share this post on LinkedIn",
+    },
     { name: "telegram", url: "https://t.me/share/url?url=" },
     { name: "mail", url: "mailto:?subject=See%20this%20post&body=" },
   ],
