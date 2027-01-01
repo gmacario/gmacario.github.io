@@ -19,6 +19,7 @@ export default {
     backToTop: "Back to top",
     goBack: "Go back",
     editPage: "Edit page",
+    feedback: "Feedback",
     previousPost: "Previous Post",
     nextPost: "Next Post",
   },
